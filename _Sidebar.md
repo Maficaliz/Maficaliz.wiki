@@ -1,0 +1,1 @@
+tecnicamente isso é a folha de configuração do sidebar
